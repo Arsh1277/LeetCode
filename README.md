@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Arsh1277/LeetCode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Arsh1277/LeetCode/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/Arsh1277/LeetCode/tree/master/0832-flipping-an-image) |
+| [0860-lemonade-change](https://github.com/Arsh1277/LeetCode/tree/master/0860-lemonade-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/Arsh1277/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Arsh1277/LeetCode/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Arsh1277/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Arsh1277/LeetCode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Arsh1277/LeetCode/tree/master/0055-jump-game) |
 | [0621-task-scheduler](https://github.com/Arsh1277/LeetCode/tree/master/0621-task-scheduler) |
+| [0860-lemonade-change](https://github.com/Arsh1277/LeetCode/tree/master/0860-lemonade-change) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Arsh1277/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Prefix Sum
 |  |
