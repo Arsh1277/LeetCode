@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Arsh1277/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Arsh1277/LeetCode/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/Arsh1277/LeetCode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Arsh1277/LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Arsh1277/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Arsh1277/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arsh1277/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Arsh1277/LeetCode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Arsh1277/LeetCode/tree/master/0055-jump-game) |
 | [0621-task-scheduler](https://github.com/Arsh1277/LeetCode/tree/master/0621-task-scheduler) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Arsh1277/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Prefix Sum
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Arsh1277/LeetCode/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arsh1277/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Arsh1277/LeetCode/tree/master/0392-is-subsequence) |
 ## Counting Sort
